@@ -6,3 +6,4 @@ venv/
 WESAD/
 *.pkl
 *.zip
+wesad_windowed_features.csv
